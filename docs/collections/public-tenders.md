@@ -8,7 +8,7 @@ Contract notices from public buyers — who is buying what, where, and by when.
 
 ### How it divides
 
-42,878 notices are filed under Germany — 24.6% of those that declare it.
+44,517 notices are filed under Germany — 24.6% of those that declare it.
 
 ### What you can do with it
 
