@@ -8,7 +8,7 @@ Trademark registrations read from the offices that grant them — searchable by 
 
 ### How it divides
 
-332,400 marks are filed under Canada — 44.4% of those that declare it.
+396,000 marks are filed under Canada — 48.8% of those that declare it.
 
 ### What you can do with it
 

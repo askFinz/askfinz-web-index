@@ -8,7 +8,7 @@ Registered studies kept as registry records — with phase, sponsor and recruiti
 
 ### How it divides
 
-1,163,338 records sit on the Medical knowledge shelf — 94.3% of the collection.
+1,168,859 records sit on the Medical knowledge shelf — 94.4% of the collection.
 
 ### What you can do with it
 
