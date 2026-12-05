@@ -6,10 +6,6 @@ Registered studies kept as registry records — with phase, sponsor and recruiti
 
 ## Key points
 
-### How it divides
-
-1,168,859 records sit on the Medical knowledge shelf — 94.4% of the collection.
-
 ### What you can do with it
 
 Find the trial, not the article about it — The registered study itself, rather than coverage of it.
