@@ -39,7 +39,7 @@ Reading is staged — cheap methods handle the overwhelming majority of pages, a
 - [The best web index for AI and LLM workflows](https://askfinz.com/web-index/best-web-index-for-ai)
 - [What is web indexing?](https://askfinz.com/web-index/what-is-web-indexing)
 - [Web scraping alternative: index, don't scrape](https://askfinz.com/web-index/vs-web-scraping)
-- [No rented proxies, no rotation](https://askfinz.com/web-index/no-proxies)
+- [Web index for AI agents: answers with sources](https://askfinz.com/web-index/for-ai-agents)
 
 ---
 

@@ -13,12 +13,11 @@ askFinz runs its own index of the web rather than renting results from another s
 ## The web index
 
 - [Our own web index for AI, with sources](docs/web-index/web-index.md): askFinz runs its own real-time index of the web — fed by the browser extension, the desktop app, askFinz OS devices, indexer machines and partner sites.
-- [How the index works](docs/web-index/how-the-index-works.md): askFinz reads the web itself and keeps its own index — three stages and a head start, a distributed fleet, and about 35.2 KB of storage per page.
+- [How the index works](docs/web-index/how-the-index-works.md): askFinz reads the web itself and keeps its own index — read once, filed by what each page is, and about 35.5 KB of storage per page.
 - [The best web index for AI and LLM workflows](docs/web-index/best-web-index-for-ai.md): Most AI products rent someone else's search results. askFinz reads the web itself and answers from a standing index, filed by what each document is.
 - [What is web indexing?](docs/web-index/what-is-web-indexing.md): Web indexing in plain English: crawl, read, store, retrieve. Most indexes store links to pages — askFinz stores what the pages actually say.
 - [Web scraping alternative: index, don't scrape](docs/web-index/vs-web-scraping.md): Scraping charges you per page, every time, and breaks the moment a site redesigns. Indexing is done once, ahead of time, and stays fresh on its own.
 - [What makes a web indexer AI-powered](docs/web-index/ai-web-indexer.md): An AI web indexer reads pages for meaning instead of keywords, files them by what they are, and answers in milliseconds. Here's what that actually takes.
-- [No rented proxies, no rotation](docs/web-index/no-proxies.md): askFinz doesn't rent a residential proxy pool. Its fleet reads from its own machines in several countries, and a refusal is retried, not laundered.
 - [Web index for AI agents: answers with sources](docs/web-index/for-ai-agents.md): Chat, Research, Search and News all read from the same index. It's what powers every askFinz app, not a feed sold or licensed on its own.
 
 ## Collections
@@ -86,4 +85,4 @@ askFinz runs its own index of the web rather than renting results from another s
 
 Every file here is a structured summary generated from the matching page on askfinz.com, and links back to it. The website is the source of truth; if the two ever differ, trust the site.
 
-Generated 2026-12-05.
+Generated 2026-12-06.

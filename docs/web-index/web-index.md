@@ -75,7 +75,7 @@ Pages are checked before they go in: dead ends and unsafe sites stay out, and ev
 - [What is web indexing?](https://askfinz.com/web-index/what-is-web-indexing)
 - [Web scraping alternative: index, don't scrape](https://askfinz.com/web-index/vs-web-scraping)
 - [What makes a web indexer AI-powered](https://askfinz.com/web-index/ai-web-indexer)
-- [No rented proxies, no rotation](https://askfinz.com/web-index/no-proxies)
+- [Web index for AI agents: answers with sources](https://askfinz.com/web-index/for-ai-agents)
 
 ---
 

@@ -43,7 +43,7 @@ No. A scraping service sells you fetches; askFinz keeps its own index and answer
 - [The best web index for AI and LLM workflows](https://askfinz.com/web-index/best-web-index-for-ai)
 - [What is web indexing?](https://askfinz.com/web-index/what-is-web-indexing)
 - [What makes a web indexer AI-powered](https://askfinz.com/web-index/ai-web-indexer)
-- [No rented proxies, no rotation](https://askfinz.com/web-index/no-proxies)
+- [Web index for AI agents: answers with sources](https://askfinz.com/web-index/for-ai-agents)
 
 ---
 

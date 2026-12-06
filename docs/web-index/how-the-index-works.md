@@ -1,14 +1,10 @@
 # How the index works
 
-askFinz reads the web itself and keeps its own index — three stages and a head start, a distributed fleet, and about 35.2 KB of storage per page.
+askFinz reads the web itself and keeps its own index — read once, filed by what each page is, and about 35.5 KB of storage per page.
 
 **Canonical page:** [https://askfinz.com/how-the-index-works](https://askfinz.com/how-the-index-works)
 
 ## Key points
-
-### Three stages. Almost nothing reaches the third
-
-Pages differ enormously in how hard they are to read. Rather than treat them all the same, each one starts cheap and only escalates if it has to.
 
 ### Most sites never notice us, because there is very little to notice
 
@@ -51,7 +47,7 @@ Every page is checked before it goes in: error screens and locked pages stay out
 - [What is web indexing?](https://askfinz.com/web-index/what-is-web-indexing)
 - [Web scraping alternative: index, don't scrape](https://askfinz.com/web-index/vs-web-scraping)
 - [What makes a web indexer AI-powered](https://askfinz.com/web-index/ai-web-indexer)
-- [No rented proxies, no rotation](https://askfinz.com/web-index/no-proxies)
+- [Web index for AI agents: answers with sources](https://askfinz.com/web-index/for-ai-agents)
 
 ---
 

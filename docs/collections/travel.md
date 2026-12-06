@@ -8,7 +8,7 @@ Routes, stays and activities read from operators, with dates and availability ke
 
 ### How it divides
 
-286,314 listings sit on the Things to do shelf — 71.3% of the collection.
+286,978 listings sit on the Things to do shelf — 70.7% of the collection.
 
 ### What you can do with it
 
