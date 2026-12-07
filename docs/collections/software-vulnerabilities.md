@@ -8,7 +8,7 @@ Disclosed weaknesses in software and the systems built on it, held as records �
 
 ### How it divides
 
-88,359 disclosures are filed under Medium — 45.1% of those that declare it.
+88,391 disclosures are filed under Medium — 45.1% of those that declare it.
 
 ### What you can do with it
 

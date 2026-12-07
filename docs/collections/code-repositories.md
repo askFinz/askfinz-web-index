@@ -8,7 +8,7 @@ Libraries findable by what they do rather than what they are called, with the do
 
 ### How it divides
 
-159,858 repositories are filed under Python — 54.9% of those that declare it.
+160,843 repositories are filed under Python — 55.0% of those that declare it.
 
 ### What you can do with it
 
