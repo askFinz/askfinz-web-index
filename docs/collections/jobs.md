@@ -8,7 +8,7 @@ Roles read from the employer's own posting rather than an aggregator's copy, whi
 
 ### How it divides
 
-42,880 postings are filed under Medical — 34.0% of those that declare it.
+42,882 postings are filed under Medical — 33.8% of those that declare it.
 
 ### What you can do with it
 
