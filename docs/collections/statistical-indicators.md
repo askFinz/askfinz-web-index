@@ -8,7 +8,7 @@ Economic and development indicators held as records rather than as pages describ
 
 ### How it divides
 
-12,835 indicators are filed under Annual — 37.8% of those that declare it.
+12,836 indicators are filed under Annual — 37.8% of those that declare it.
 
 ### What you can do with it
 

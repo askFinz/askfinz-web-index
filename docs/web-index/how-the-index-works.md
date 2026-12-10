@@ -1,6 +1,6 @@
 # How the index works
 
-askFinz reads the web itself and keeps its own index — read once, filed by what each page is, and about 35.9 KB of storage per page.
+askFinz reads the web itself and keeps its own index — read once, filed by what each page is, and about 36.1 KB of storage per page.
 
 **Canonical page:** [https://askfinz.com/how-the-index-works](https://askfinz.com/how-the-index-works)
 
