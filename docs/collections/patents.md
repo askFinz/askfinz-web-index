@@ -8,7 +8,7 @@ Granted patents and published applications from more than a hundred patent offic
 
 ### How it divides
 
-236,912 publications are filed under United States — 37.7% of those that declare it.
+236,916 publications are filed under United States — 37.2% of those that declare it.
 
 ### What you can do with it
 

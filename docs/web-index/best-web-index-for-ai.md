@@ -20,7 +20,7 @@ Reading the web continuously is the expensive part of running an index, and it i
 
 ### At the floor, and honest about it
 
-Every rate below was read off the vendor’s own pricing page, and every capability off their own documentation, on 7 September 2026.
+Every rate below was read off the vendor’s own pricing page, and every capability off their own documentation, on 10 December 2026.
 
 ### Five questions that settle it faster than a rate card
 
@@ -46,7 +46,7 @@ Every collection page publishes its own size, how it divides, and what one recor
 
 ### Is askFinz the cheapest web index?
 
-It is at the floor rather than below it, and the honest answer depends on what the call returns. Among services that hold their own index and return the matched passage, askFinz's bundled $1.00 per 1,000 is the cheapest published rate, tied with one other. Services that return ranked links without the page text are cheaper — that is a thinner call, and a fair comparison says so. The full table, with every rate read off the vendor's own page, is on the pricing page.
+It is at the floor rather than below it, and the honest answer depends on what the call returns. Among services that hold their own index and return the matched passage, askFinz's bundled $1.00 per 1,000 is level with Parallel at $1.00; Keiro goes lower on its Production plan ($0.60 billed yearly, $0.66 monthly). Services that return ranked links without the page text are cheaper — that is a thinner call, and a fair comparison says so. The full table, with every rate read off the vendor's own page, is on the pricing page.
 
 ### Does askFinz rent its search results from a search engine?
 
