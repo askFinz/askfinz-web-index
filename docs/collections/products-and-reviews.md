@@ -8,7 +8,7 @@ The same item recognised across shops, so you compare a product rather than ten 
 
 ### How it divides
 
-1,939,157 products sit on the Products shelf — 89.7% of the collection.
+1,994,879 products sit on the Products shelf — 89.9% of the collection.
 
 ### What you can do with it
 
