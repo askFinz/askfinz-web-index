@@ -8,7 +8,7 @@ Models published for others to use, held as records — so one can be found by w
 
 ### How it divides
 
-3,299 models are filed under Transformers — 30.6% of those that declare it.
+3,305 models are filed under Transformers — 30.6% of those that declare it.
 
 ### What you can do with it
 
