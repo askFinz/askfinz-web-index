@@ -8,7 +8,7 @@ Ordinary web pages, read and kept as pages. The collection everything else is fi
 
 ### How it divides
 
-136,408,224 passages are filed under General — 62.0% of those that declare it.
+139,024,825 passages are filed under General — 62.1% of those that declare it.
 
 ### What you can do with it
 

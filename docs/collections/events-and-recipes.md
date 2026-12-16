@@ -8,7 +8,7 @@ Events and recipes held with their quantities, timings and places intact rather 
 
 ### How it divides
 
-619,146 entries sit on the Events shelf — 98.8% of the collection.
+628,776 entries sit on the Events shelf — 98.9% of the collection.
 
 ### What you can do with it
 
