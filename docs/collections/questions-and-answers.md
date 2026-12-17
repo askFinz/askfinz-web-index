@@ -8,7 +8,7 @@ Threads read for their resolution — the accepted answer rather than the longes
 
 ### How it divides
 
-15,345 threads are filed under Hackernews — 57.5% of those that declare it.
+15,586 threads are filed under Hackernews — 57.8% of those that declare it.
 
 ### What you can do with it
 

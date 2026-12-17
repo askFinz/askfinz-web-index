@@ -8,7 +8,7 @@ Granted patents and published applications from more than a hundred patent offic
 
 ### How it divides
 
-236,961 publications are filed under United States — 34.4% of those that declare it.
+244,213 publications are filed under European Patent Office — 35.0% of those that declare it.
 
 ### What you can do with it
 

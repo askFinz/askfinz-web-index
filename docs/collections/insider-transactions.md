@@ -8,7 +8,7 @@ Share dealings disclosed by the people closest to a company, held as records. Th
 
 ### How it divides
 
-36,142 transactions are filed under United States — 91.3% of those that declare it.
+36,899 transactions are filed under United States — 91.2% of those that declare it.
 
 ### What you can do with it
 

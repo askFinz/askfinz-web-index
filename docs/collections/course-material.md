@@ -8,7 +8,7 @@ What a programme actually teaches, read from the institution rather than a direc
 
 ### How it divides
 
-30,305 courses are filed under Personal development — 25.2% of those that declare it.
+38,242 courses are filed under Personal development — 28.0% of those that declare it.
 
 ### What you can do with it
 
