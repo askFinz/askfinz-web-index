@@ -8,7 +8,7 @@ Granted patents and published applications from more than a hundred patent offic
 
 ### How it divides
 
-244,213 publications are filed under European Patent Office — 35.0% of those that declare it.
+244,239 publications are filed under European Patent Office — 34.6% of those that declare it.
 
 ### What you can do with it
 
