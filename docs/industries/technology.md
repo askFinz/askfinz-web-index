@@ -8,7 +8,7 @@ Specifications from the bodies that issue them, repositories read with their doc
 
 ### Specifications, repositories, filings and threads
 
-1.2M specifications Standards & specifications +3% in the last seven days covers 1967–2026 2.6 KB per record, stored Who issues them: International Organization for Standardization 57 % · IETF 38 % · NIST 4 %
+1.2M specifications Standards & specifications +2% in the last seven days covers 1967–2026 2.6 KB per record, stored Who issues them: International Organization for Standardization 57 % · IETF 38 % · NIST 4 %
 
 ### A repository is only findable if its documentation was read
 
