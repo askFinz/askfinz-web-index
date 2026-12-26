@@ -8,7 +8,7 @@ Organisations, places and other named things filed as records in their own right
 
 ### How it divides
 
-18,213 entities are filed under Company — 40.8% of those that declare it.
+18,268 entities are filed under Company — 40.6% of those that declare it.
 
 ### What you can do with it
 

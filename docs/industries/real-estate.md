@@ -8,7 +8,7 @@ Property listings, the construction pipeline around them, building materials, an
 
 ### Listings, pipeline and materials, counted together
 
-Public tenders 4.0M notices Jurisdictions: Germany leads at 30 %
+Public tenders 4.1M notices Jurisdictions: Germany leads at 30 %
 
 ### Pick the part of the decision you are actually on
 

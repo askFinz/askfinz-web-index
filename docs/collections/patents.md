@@ -8,7 +8,7 @@ Granted patents and published applications from more than a hundred patent offic
 
 ### How it divides
 
-244,239 publications are filed under European Patent Office — 34.6% of those that declare it.
+244,618 publications are filed under European Patent Office — 34.7% of those that declare it.
 
 ### What you can do with it
 
@@ -17,10 +17,6 @@ Search by what it does — Describe the invention in your own words and find the
 ### Filed to answer
 
 Which companies filed on solid-state batteries in Japan last year?
-
-### Written to
-
-A new record is a newly published publication. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 
