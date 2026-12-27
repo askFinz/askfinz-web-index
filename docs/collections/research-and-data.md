@@ -6,6 +6,10 @@ Open-access research read in full — with the datasets a finding rests on kept 
 
 ## Key points
 
+### How it divides
+
+2,890 works are filed under 2026 — 2.9% of those that declare it.
+
 ### What you can do with it
 
 Trace a claim to its study — Find the work a figure came from, not an article summarising it.
@@ -13,10 +17,6 @@ Trace a claim to its study — Find the work a figure came from, not an article 
 ### Filed to answer
 
 Which studies tested this in adults over 65, and how many people did they enrol?
-
-### Written to
-
-A new record is a newly published work. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

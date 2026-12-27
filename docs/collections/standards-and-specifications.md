@@ -6,6 +6,10 @@ Technical standards in full — the documents that define how systems actually i
 
 ## Key points
 
+### How it divides
+
+The breakdown for this collection could not be read just now, so none is shown. This says nothing about how the collection divides — only that the figure behind the chart was unavailable when this page was built.
+
 ### What you can do with it
 
 Search the actual spec — Ask how something is supposed to behave and land on the paragraph that defines it.
@@ -13,10 +17,6 @@ Search the actual spec — Ask how something is supposed to behave and land on t
 ### Filed to answer
 
 What does the specification actually require here, in the normative text?
-
-### Written to
-
-A new record is a newly published specification. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

@@ -6,6 +6,10 @@ Research material held as records in its own right, apart from the papers, repor
 
 ## Key points
 
+### How it divides
+
+224,601 records are filed under Technical report — 83.1% of those that declare it.
+
 ### What you can do with it
 
 Reach material the other shelves do not hold — Work that is neither a paper, a report nor a data set has somewhere to be, instead of being filed under whichever of the three fits worst.
