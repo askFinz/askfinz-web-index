@@ -6,10 +6,6 @@ The settled account of a subject, read from the maintained entry rather than a c
 
 ## Key points
 
-### How it divides
-
-No field on 12,447,366 entries takes more than one recurring value worth charting, so nothing is broken out here. A breakdown needs two values to compare; one band would only reprint the count above.
-
 ### What you can do with it
 
 Get the settled position first — The accepted account leads, rather than the loudest argument about it.
@@ -17,6 +13,10 @@ Get the settled position first — The accepted account leads, rather than the l
 ### Filed to answer
 
 What is the accepted definition of this term, and who disagrees with it?
+
+### Written to
+
+A new record is a newly published entrie. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

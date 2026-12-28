@@ -8,7 +8,7 @@ Events and recipes held with their quantities, timings and places intact rather 
 
 ### How it divides
 
-The breakdown for this collection could not be read just now, so none is shown. This says nothing about how the collection divides — only that the figure behind the chart was unavailable when this page was built.
+710,353 entries sit on the Events shelf — 98.8% of the collection.
 
 ### What you can do with it
 
@@ -17,6 +17,10 @@ Keep the practical detail — Quantities, timings, dates and places as structure
 ### Filed to answer
 
 What is on near me on a given evening, and what does it actually involve?
+
+### Written to
+
+A new record is a newly published entrie. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

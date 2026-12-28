@@ -6,10 +6,6 @@ Technical standards in full — the documents that define how systems actually i
 
 ## Key points
 
-### How it divides
-
-The breakdown for this collection could not be read just now, so none is shown. This says nothing about how the collection divides — only that the figure behind the chart was unavailable when this page was built.
-
 ### What you can do with it
 
 Search the actual spec — Ask how something is supposed to behave and land on the paragraph that defines it.

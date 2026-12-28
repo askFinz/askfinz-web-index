@@ -6,10 +6,6 @@ Judgments from national and supranational courts, and the acts, regulations and 
 
 ## Key points
 
-### How it divides
-
-The breakdown for this collection could not be read just now, so none is shown. This says nothing about how the collection divides — only that the figure behind the chart was unavailable when this page was built.
-
 ### What you can do with it
 
 Search by the point of law — Describe the issue and find the judgments that turned on it, without knowing the case name.
@@ -17,6 +13,10 @@ Search by the point of law — Describe the issue and find the judgments that tu
 ### Filed to answer
 
 Which judgments have turned on this issue, when I do not know a single case name?
+
+### Written to
+
+A new record is a newly published document. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

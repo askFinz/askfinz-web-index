@@ -8,7 +8,7 @@ Specifications from the bodies that issue them, repositories read with their doc
 
 ### Specifications, repositories, filings and threads
 
-specifications Standards & specifications 694k repositories Code repositories +4% in the last seven days 2.1 KB per record, stored 1.8M publications Patent publications covers 2025–2026 Filing office: European Patent Office 37 % · United States 37 % · WIPO (PCT) 13 %
+1.2M specifications Standards & specifications covers 1967–2026 2.6 KB per record, stored Who issues them: International Organization for Standardization 57 % · IETF 38 % · NIST 4 %
 
 ### A repository is only findable if its documentation was read
 

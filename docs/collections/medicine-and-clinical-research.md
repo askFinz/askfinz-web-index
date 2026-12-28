@@ -6,10 +6,6 @@ Registered studies kept as registry records — with phase, sponsor and recruiti
 
 ## Key points
 
-### How it divides
-
-399,717 records are filed under Clinical care — 29.0% of those that declare it.
-
 ### What you can do with it
 
 Find the trial, not the article about it — The registered study itself, rather than coverage of it.
@@ -17,6 +13,10 @@ Find the trial, not the article about it — The registered study itself, rather
 ### Filed to answer
 
 Which trials for this condition are still recruiting, and where?
+
+### Written to
+
+A new record is something newly published. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

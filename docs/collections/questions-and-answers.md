@@ -8,7 +8,7 @@ Threads read for their resolution — the accepted answer rather than the longes
 
 ### How it divides
 
-The breakdown for this collection could not be read just now, so none is shown. This says nothing about how the collection divides — only that the figure behind the chart was unavailable when this page was built.
+16,929 threads are filed under Hackernews — 59.9% of those that declare it.
 
 ### What you can do with it
 
@@ -17,6 +17,10 @@ Skip to what resolved it — The accepted answer leads, which is rarely the long
 ### Filed to answer
 
 Does the accepted fix still apply to the version I am running?
+
+### Written to
+
+A new record is a newly published thread. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 
