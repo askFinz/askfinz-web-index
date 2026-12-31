@@ -18,6 +18,10 @@ Read the employer's own words — Aggregator copies are frequently edited or out
 
 Which employers are hiring for this work, in their own words?
 
+### Written to
+
+A new record is a newly published posting. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
+
 ### Where it stops
 
 It is not an application service. You will find the employer's posting; applying happens on their site.
