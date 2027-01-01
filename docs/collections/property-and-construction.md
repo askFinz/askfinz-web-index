@@ -14,10 +14,6 @@ Work from live listings — What is available now, not a written-up description 
 
 What is on the market in this area right now, in this price range?
 
-### Written to
-
-A new record is a newly published listing. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
-
 ### Where it stops
 
 A listing is not a valuation, and an asking price is not a sale price.
