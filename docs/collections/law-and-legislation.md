@@ -14,10 +14,6 @@ Search by the point of law — Describe the issue and find the judgments that tu
 
 Which judgments have turned on this issue, when I do not know a single case name?
 
-### Written to
-
-A new record is a newly published document. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
-
 ### Where it stops
 
 It is not legal advice, and a judgment found is not a judgment that binds you.

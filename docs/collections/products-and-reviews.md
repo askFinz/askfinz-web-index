@@ -8,7 +8,7 @@ The same item recognised across shops, so you compare a product rather than ten 
 
 ### How it divides
 
-2,670,750 products sit on the Products shelf — 92.2% of the collection.
+No field on 226,701 products takes more than one recurring value worth charting, so nothing is broken out here. A breakdown needs two values to compare; one band would only reprint the count above.
 
 ### What you can do with it
 
@@ -17,10 +17,6 @@ Compare an item, not ten listings — Duplicate listings collapse into the singl
 ### Filed to answer
 
 Which retailers carry this exact model, rather than one that looks like it?
-
-### Written to
-
-A new record is a newly published product. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
 
 ### Where it stops
 

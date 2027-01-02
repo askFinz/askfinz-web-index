@@ -18,6 +18,10 @@ See what is really covered — The syllabus itself, before committing time or mo
 
 Is this module an introduction, or does it assume a degree already?
 
+### Written to
+
+A new record is a newly published course. A revision replaces the text on the record that already exists rather than adding a second one, so the count does not double.
+
 ### Where it stops
 
 It is not admissions guidance, and it does not reliably hold fees, deadlines or entry requirements.
